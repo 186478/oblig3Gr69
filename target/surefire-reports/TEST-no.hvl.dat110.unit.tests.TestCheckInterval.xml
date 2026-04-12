@@ -15,9 +15,8 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="GB"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-25\bin"/>
-    <property name="sun.java.command" value="C:\Users\2004a\AppData\Local\Temp\surefire10885007334458266304\surefirebooter-20260323125519959_3.jar C:\Users\2004a\AppData\Local\Temp\surefire10885007334458266304 2026-03-23T12-55-19_671-jvmRun1 surefire-20260323125519959_1tmp surefire_0-20260323125519959_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\2004a\AppData\Local\Temp\surefire6942292888743037794\surefirebooter-20260412194340683_3.jar C:\Users\2004a\AppData\Local\Temp\surefire6942292888743037794 2026-04-12T19-43-40_352-jvmRun1 surefire-20260412194340683_1tmp surefire_0-20260412194340683_2tmp"/>
     <property name="jdk.debug" value="release"/>
-    <property name="test" value="TestCheckInterval"/>
     <property name="surefire.test.class.path" value="C:\Users\2004a\HVL\aar2\vaar\DAT110\Project 3\target\test-classes;C:\Users\2004a\HVL\aar2\vaar\DAT110\Project 3\target\classes;C:\Users\2004a\.m2\repository\org\apache\logging\log4j\log4j-core\2.20.0\log4j-core-2.20.0.jar;C:\Users\2004a\.m2\repository\org\apache\logging\log4j\log4j-api\2.20.0\log4j-api-2.20.0.jar;C:\Users\2004a\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.9.2\junit-jupiter-api-5.9.2.jar;C:\Users\2004a\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\2004a\.m2\repository\org\junit\platform\junit-platform-commons\1.9.2\junit-platform-commons-1.9.2.jar;C:\Users\2004a\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="C:\Users\2004a"/>
@@ -31,7 +30,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\2004a\AppData\Local\Temp\surefire10885007334458266304\surefirebooter-20260323125519959_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\2004a\AppData\Local\Temp\surefire6942292888743037794\surefirebooter-20260412194340683_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="25.0.1+8-LTS-27"/>
